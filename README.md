@@ -16,3 +16,18 @@ ${\color{#414d57}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝐟𝐢𝐥𝐭𝐡/�
   ![](https://komarev.com/ghpvc/?username=fiilthydog&color=5c6b77&style=for-the-badge&label=fleas)
 
   <img src="https://i.postimg.cc/tg1N4sbZ/GIT-CLAW.png" width="550">
+
+<br>
+
+  <a href="https://fiilth.straw.page">
+  <img src="https://i.postimg.cc/MTfcBB3j/GIT-STRAW.png" alt="strawpage" height="50">
+</a>
+
+
+<a href="https://placehold.co/">
+  <img src="https://i.postimg.cc/9My7STdN/GIT-PRNS.png" alt="prns" height="50">
+</a>
+
+<a href="https://placehold.co/">
+  <img src="https://i.postimg.cc/pTvTmS8v/GIT-ATABOOK.png" alt="atabook" height="50">
+</a>

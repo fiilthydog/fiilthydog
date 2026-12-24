@@ -11,7 +11,7 @@ ${\color{#414d57}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝐟𝐢𝐥𝐭𝐡/�
   <img align="left" src="https://i.postimg.cc/3rCvK8gd/scary-monster-(1).png" width="250">
   
  <p align="right">
-  <img src="https://i.postimg.cc/XJZ6sY4x/GIT-TBC.png" width="200"> 
+  <img src="https://i.postimg.cc/XJZ6sY4x/GIT-TBC.png" width="300"> 
 
   ![](https://komarev.com/ghpvc/?username=fiilthydog&color=5c6b77&style=for-the-badge&label=fleas)
 

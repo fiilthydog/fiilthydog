@@ -15,4 +15,4 @@ ${\color{#414d57}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝐟𝐢𝐥𝐭𝐡/�
 
   ![](https://komarev.com/ghpvc/?username=fiilthydog&color=5c6b77&style=for-the-badge&label=fleas)
 
-  <img src="https://i.postimg.cc/tg1N4sbZ/GIT-CLAW.png" width="450">
+  <img src="https://i.postimg.cc/tg1N4sbZ/GIT-CLAW.png" width="550">

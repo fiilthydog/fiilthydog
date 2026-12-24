@@ -19,7 +19,7 @@ ${\color{#414d57}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝐟𝐢𝐥𝐭𝐡/�
 
 <br>
 
-  <a href="https://fiilth.straw.page">
+  <a href="https://placehold.co/">
   <img src="https://i.postimg.cc/MTfcBB3j/GIT-STRAW.png" alt="strawpage" height="50">
 </a>
 

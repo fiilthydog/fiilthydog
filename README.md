@@ -31,6 +31,10 @@ ${\color{#414d57}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝐟𝐢𝐥𝐭𝐡/�
 </a>
 
 <a href="https://placehold.co/">
+  <img src="https://i.postimg.cc/rwS2Dw9c/GIT-CARRD.png" alt="carrd" height="50">
+</a>
+
+<a href="https://placehold.co/">
   <img src="https://i.postimg.cc/pTvTmS8v/GIT-ATABOOK.png" alt="atabook" height="50">
 </a>
 
